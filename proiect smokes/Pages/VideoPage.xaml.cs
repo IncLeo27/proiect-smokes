@@ -44,4 +44,4 @@ namespace CSGO_Smokes_App.Pages
             NavigationService.GoBack();
         }
     }
-}
+} 
