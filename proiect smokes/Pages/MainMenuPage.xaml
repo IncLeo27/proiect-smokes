@@ -1,0 +1,62 @@
+﻿<Page x:Class="CSGO_Smokes_App.Pages.MainMenuPage" 
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="MainMenuPage" Background="#1e1e1e">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto"> 
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,20,0,20">
+            <TextBlock Text="ALEGE O HARTA:" FontSize="40" Foreground="RED" Margin="20" HorizontalAlignment="Center" FontWeight="Bold"/>
+
+            <UniformGrid Columns="2" Width="600">
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Mirage">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/mirage.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="MIRAGE" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Inferno">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/inferno.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="INFERNO" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Nuke">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/nuke.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="NUKE" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Ancient">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/ancient.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="ANCIENT" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Train">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/train.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="TRAIN" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Dust2">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/dust.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="DUST2" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Width="250" Height="150" Margin="10" Click="Map_Click" Tag="Overpass">
+                    <StackPanel>
+                        <Image Source="/Assets/Maps/overpass.jpg" Height="100" Stretch="UniformToFill"/>
+                        <TextBlock Text="OVERPASS" HorizontalAlignment="Center" Foreground="Black" FontWeight="Bold"/>
+                    </StackPanel>
+                </Button>
+            </UniformGrid>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

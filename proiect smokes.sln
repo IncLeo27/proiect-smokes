@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSGO_Smokes_App", "proiect smokes\CSGO_Smokes_App.csproj", "{45BDB6DF-A8AC-49DD-959D-4AD417F5658A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45BDB6DF-A8AC-49DD-959D-4AD417F5658A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45BDB6DF-A8AC-49DD-959D-4AD417F5658A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45BDB6DF-A8AC-49DD-959D-4AD417F5658A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45BDB6DF-A8AC-49DD-959D-4AD417F5658A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61863740-BFAA-486B-9710-6537C1FBD561}
+	EndGlobalSection
+EndGlobal
